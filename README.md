@@ -4,7 +4,7 @@ Code accompanying:
 
 > G. E. Patenotte, Y. Kim, S. Gebretsadkan, and K.-K. Ni,
 > "Absence of Far-Detuned Attractive Optical Traps for Alkali Rydberg Atoms" (2026).
-> <!-- DOI: add once assigned -->
+> [arXiv:2603.24789](https://arxiv.org/abs/2603.24789)
 
 ## Overview
 

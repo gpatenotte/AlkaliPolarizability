@@ -14,9 +14,9 @@ authors:
   - family-names: Ni
     given-names: Kang-Kuen
     affiliation: "Harvard University"
-date-released: 2026
+date-released: 2026-03-29
 license: MIT
-repository-code: "https://github.com/gabrielpatenotte/AbsenceCode"
+repository-code: "https://github.com/gpatenotte/AlkaliPolarizability"
 preferred-citation:
   type: article
   title: "Absence of Far-Detuned Attractive Optical Traps for Alkali Rydberg Atoms"
@@ -30,6 +30,10 @@ preferred-citation:
     - family-names: Ni
       given-names: Kang-Kuen
   year: 2026
+  url: "https://arxiv.org/abs/2603.24789"
+  identifiers:
+    - type: other
+      value: "arXiv:2603.24789"
   # doi: "10.XXXX/XXXXXX"         # add once assigned
   # journal: ""                    # add once published
   # volume:
