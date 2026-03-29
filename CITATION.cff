@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Absence of Far-Detuned Attractive Optical Traps for Alkali Rydberg Atoms: Code"
+authors:
+  - family-names: Patenotte
+    given-names: Gabriel E.
+    affiliation: "Harvard University"
+  - family-names: Kim
+    given-names: Youngshin
+    affiliation: "Harvard University"
+  - family-names: Gebretsadkan
+    given-names: Samuel
+    affiliation: "Harvard University"
+  - family-names: Ni
+    given-names: Kang-Kuen
+    affiliation: "Harvard University"
+date-released: 2026
+license: MIT
+repository-code: "https://github.com/gabrielpatenotte/AbsenceCode"
+preferred-citation:
+  type: article
+  title: "Absence of Far-Detuned Attractive Optical Traps for Alkali Rydberg Atoms"
+  authors:
+    - family-names: Patenotte
+      given-names: Gabriel E.
+    - family-names: Kim
+      given-names: Youngshin
+    - family-names: Gebretsadkan
+      given-names: Samuel
+    - family-names: Ni
+      given-names: Kang-Kuen
+  year: 2026
+  # doi: "10.XXXX/XXXXXX"         # add once assigned
+  # journal: ""                    # add once published
+  # volume:
+  # pages:

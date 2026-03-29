@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Lifetime cache (large; regenerate with build-cache command)
+*_lifetime_cache.json
+
+# Cached computation data
+*.npz
+*.npy
+*.db
+
+# Plots and figures
+*.png
+*.pdf
+*.svg
+
+# Jupyter notebooks (development only)
+*.ipynb
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
