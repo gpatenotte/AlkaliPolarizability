@@ -34,3 +34,6 @@ env/
 .vscode/
 .idea/
 *.swp
+
+# Claude Code
+.claude/
